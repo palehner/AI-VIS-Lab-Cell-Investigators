@@ -37,8 +37,12 @@ The further process included the activation maps visualization on the selected l
 ## 2. Visualizations' reflection 
 
 ### Human-only pair
+The visualizations of the Human-only pair were focused the presenting 3 different perceptions of the t-SNE method for the 8 selected layers of the model.
+The visulizations were very informative about how t-SNE grouping is correlated with the region of the image , the level of mean of activations of each map and channels ID
 
 ### AI-aid pair
+The AI-aid pair uses the LLM contribution to create enhanced data analysis/statistics for the PCA implemtation outputs' interpretation.
+Additioanlly, the AI-aid created activation maps visualization makes the regions of the image that are activated in each endoder/decoder stage obvious to the human.
 
 
 ## 3. Investigation Findings 
