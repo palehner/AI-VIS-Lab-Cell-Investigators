@@ -57,8 +57,32 @@ Additioanlly, the AI-aid created activation maps visualization makes the regions
 The border effect shows up in both paths: a top-edge band in many maps and strong edge responses in the deepest block (res_down_3 channels 2, 6 and 19, res_up_3 channel 159).
 
 ### AI-aid pair
+Based on the activation maps the fuction of the selected leyer can be summarised as below:
+Encoder 1-Capture low-level visual information as:
+Basic intensity variations,local fluorescence patterns,initial cellular shapes, basic edges and contours, general spatial distribution of cells.
 
+Encoder 2-Focus on cellular morphology and structural features like:
+Cellular morphology,cell shape and size, local structural organization, cell boundaries and contours, differences in fluorescence intensity between cells.
 
+Encoder 3-Emphasize on intracellular patterns and discriminative cellular features like:
+Localized intracellular fluorescence patterns, more complex cellular morphology, spatial relationships between cellular structures, cell-specific intensity distributions, discriminative morphological characteristics.
+
+Encoder 4-Emphasize on high-level cellular features like:
+Complex cellular representations, characteristic cellular patterns, higher-level morphological information, discriminative features for distinguishing cellular regions from the background, combinations of lower-level structural features.
+
+Decoder 1- Emphasize on high-level semantic and cellular information like:
+General localization of cellular regions, Identification of cell-associated structures, High-level cellular representations, spatial organization of cells.
+contextual information distinguishing cellular regions from the background.
+
+Decoder 2-Focus on cellular structure refinement based on characteristics like:
+Cell shape and morphology, individual cellular regions, relative cell size, structural organization of neighboring cells, refinement of cellular contours.
+
+Decoder 3-Focus on fine-grained cellular structures and boundaries like:
+Cell contours and boundaries, separation between adjacent cells, local cellular structures, fine morphological characteristics, localized fluorescence patterns.
+
+Decoder 4- Emphasize on pixel-level localization and segmentation refinement to recover information like:
+Precise cell boundaries, individual cell outlines, fine spatial details, separation of touching cells, accurate localization of cellular regions.
+pixel-level information required for segmentation
 
 
 -The two pairs follow different directions to inspect different mechanisms of the model. The methods followed by each pair focused on  different findings because of different methos implemented  and so it was unavaidable not appear findings that other side did not overlook.
