@@ -43,13 +43,26 @@ The visulizations were very informative about how t-SNE grouping is correlated w
 ### AI-aid pair
 The AI-aid pair uses the LLM contribution to create enhanced data analysis/statistics for the PCA implemtation outputs' interpretation.
 Additioanlly, the AI-aid created activation maps visualization makes the regions of the image that are activated in each endoder/decoder stage obvious to the human.
-
+-So, with AI usage it is made more clear on the model investigators what features of the intial image are correlated with segmentation process from stage to stage.
 
 ## 3. Investigation Findings 
 
 ### Human-only pair
+-Both paths(upsampling and downsampling ) follow the same depth trend: channels decide at high resolution, tiles at low resolution.
+
+-The content of them is different. The shallow encoder groups are image copies, edge filters and speckle or texture channels. The high resolution decoder groups are cell outlines, gradient-like maps and filled cells on a flat background.
+
+-The decoder activations are larger, up to about ±2000 compared to about −900 to +500 in the encoder.
+
+The border effect shows up in both paths: a top-edge band in many maps and strong edge responses in the deepest block (res_down_3 channels 2, 6 and 19, res_up_3 channel 159).
 
 ### AI-aid pair
+
+
+
+
+-The two pairs follow different directions to inspect different mechanisms of the model. The methods followed by each pair focused on  different findings because of different methos implemented  and so it was unavaidable not appear findings that other side did not overlook.
+-During LLM usage, it was proposed (even it had complete knowledge of the  model ) to proceed in Grad-CAM implemention. After debugging process, CHATGPT conclude that Grad-CAM was unable to be implemented in the particuler model and proposed to replace Grad-CAM with activation maps. This was an event of misinterpratation of the information given to the LLM that misleaded the explanation process.
 
 
 ## 4. Collaboration with AI
