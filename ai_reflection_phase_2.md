@@ -85,9 +85,13 @@ Decoder 4- Emphasize on pixel-level localization and segmentation refinement to 
 Precise cell boundaries, individual cell outlines, fine spatial details, separation of touching cells, accurate localization of cellular regions.
 pixel-level information required for segmentation
 
+Regarding PCA method analysis can be shown that noise and blur makes the images to separate from clean ones and that only the matching restoration model(denoising the image) makes them to 'enter' the cluster of clean images. 
 
--The two pairs follow different directions to inspect different mechanisms of the model. The methods followed by each pair focused on  different findings because of different methos implemented  and so it was unavaidable not appear findings that other side did not overlook.
+
+-The two pairs follow different directions to inspect different mechanisms of the model. The methods followed by each pair focused on  different findings because of different methos implemented  and so it was unavaidable not appear findings that other side did not overlook.Particularly, the human-only pair found that the deep layers group  image by region and that shallow layers group them by channel. This is something that was overlooked by the AI-aid pair as the analysis followed was averaged over tiles. On the other hand, the AI-aid pair made a study of all type degraded images, in contrast with human-only pair that didn't made such one.
+
 -During LLM usage, it was proposed (even it had complete knowledge of the  model ) to proceed in Grad-CAM implemention. After debugging process, CHATGPT conclude that Grad-CAM was unable to be implemented in the particuler model and proposed to replace Grad-CAM with activation maps. This was an event of misinterpratation of the information given to the LLM that misleaded the explanation process.
+
 
 
 ## 4. Collaboration with AI
