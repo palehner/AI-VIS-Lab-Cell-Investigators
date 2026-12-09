@@ -48,8 +48,10 @@ Step 5:Redirect the methods of explanation (used visual methods) when the initia
 -The most helpful part of the AI use was in visualization stage of the analysed data, as complex features of the model from particualr layers can be effectively presented
 
 -The less helpful part was the initial information givenby the LLM  about the model structure as the structure can be perceived by the manual exploration of the model by the human
+
 -The intervention of the human was crucial  in the validation of the processed data and the validation of the proposed by the LLM layers to be investiogated 
 as any faulty proposal of the LLM on those stages can lead to faulty conclusion of the model's investigation
+
 -The process of an effective collaboration of human with AI should follow a closed loop form. Human initiative, ask LLM's further process and analysis, assessment of the LLMs results by human when is possible.  
 
 
