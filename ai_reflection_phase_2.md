@@ -17,15 +17,19 @@
 
 ### Human-only pair
 The Human-only pair focused on the implementing t-SNE on feature maps of the 4 encoder and 4 decoder levels of the models.The strategy that was followed was to divide the image in 9 tiles and investigating the activations of the 8 selected layers by implementing t-SNE on each feature map's data and visualize them in 3 different perceptions/colorings:
+
 a) based on mean activation of the feature map,
+
 b)based on the tile ID, 
+
 c)based on the channel ID 
 
 ### AI-aid pair
 The AI-pair focused on the investigation of the evolution of the denoising and segmentation process from layer to layer extracting and analysing feature maps of the 4 encoder levels and the 4 decoder levels of the model. Particularly, the analysis of denoising process included consideration of the images as points of an initial space, extracting the features and implementing PCA on each investigated layer and presenting how effectively the degraded and processed (partial denoised) images are separated on the particular PCA space. Addtionally, the analysis of the segmentation process included consideraton of pixels of an image as points of an initial space, extracting the features and implementing PCA on each investigated layer and presenting how effectively the object pixels are separated from the background pixels.
 The further process included the activation maps visualization on the selected layers, so as to derive the parts of the image that each endoder/decoder stage focuses on.
 
--The PCA method of the AI-pair tries to depict how the segmention process is improved for lavel/layer to layer without investigating the feuatures of the initial image are responsible for that separation improvement. This is better clarified with activation maps 
+-The PCA method of the AI-pair tries to depict how the segmention process is improved for lavel/layer to layer without investigating the feuatures of the initial image are responsible for that separation improvement. This is better clarified with activation maps.
+
 -The t-SNE method of the Human-only pair tries how strongly the t-SNE grouping result is correlated with the region of the image(tile ID), intensity of activations and channels ID 
 
 
