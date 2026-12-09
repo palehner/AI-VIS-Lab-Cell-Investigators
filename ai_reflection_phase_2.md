@@ -12,3 +12,34 @@
 **GenAI tool used:** CHATGPT  
 **Detailed record:** see `ai-interactions/`
 ---
+
+## 1. Investigating Direction
+
+### Human-only pair
+
+### AI-aid pair
+
+
+## 2. Visualizations' reflection 
+
+### Human-only pair
+
+### AI-aid pair
+
+
+## 3. Investigation Findings 
+
+### Human-only pair
+
+### AI-aid pair
+
+
+## 4. Collaboration with AI
+
+### Human-only pair
+
+### AI-aid pair
+
+
+
+
