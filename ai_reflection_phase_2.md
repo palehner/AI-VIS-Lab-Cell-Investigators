@@ -18,6 +18,8 @@
 ### Human-only pair
 
 ### AI-aid pair
+The AI-pair focused on the investigation of the evolution of the denoising and segmentation process from layer to layer extracting and analysing feature maps of the 4 encoder levels and the 4 decoder levels of the model. Particularly, the analysis of denoising process included consideration of the images as points of an initial space, extracting the features and implementing PCA on each investigated layer and presenting how effectively the degraded and processed (partial denoised) images are separated on the particular PCA space. Addtionally, the analysis of the segmentation process included consideraton of pixels of an image as points of an initial space, extracting the features and implementing PCA on each investigated layer and presenting how effectively the object pixels are separated from the background pixels.
+The further process included the activation maps visualization on the selected layers, so as to derive the parts of the image that each endoder/decoder stage focuses on.
 
 
 ## 2. Visualizations' reflection 
