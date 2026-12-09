@@ -58,6 +58,7 @@ The border effect shows up in both paths: a top-edge band in many maps and stron
 
 ### AI-aid pair
 Based on the activation maps the fuction of the selected leyer can be summarised as below:
+
 Encoder 1-Capture low-level visual information as:
 Basic intensity variations,local fluorescence patterns,initial cellular shapes, basic edges and contours, general spatial distribution of cells.
 
