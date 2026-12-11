@@ -4,22 +4,22 @@
         {
             "first_name": "Paul",
             "last_name": "Lehner",
-            "workload": 0.25
+            "workload": 0.275
         },
         {
             "first_name": "Abdul Samad",
             "last_name": "Saleem Rashid",
-            "workload": 0.25
+            "workload": 0.15
         },
         {
             "first_name": "Peter",
             "last_name": "Fischer",
-            "workload": 0.25
+            "workload": 0.3
         },
         {
             "first_name": "Ioannis",
             "last_name": "Laskos",
-            "workload": 0.25
+            "workload": 0.275
         }
        
         // ...add a record for each student
